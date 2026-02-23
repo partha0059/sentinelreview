@@ -1,0 +1,55 @@
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual Environments ─────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# ── Distribution / Packaging ─────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+
+# ── Jupyter Notebook ─────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Large Model Artifacts (too big for GitHub) ───────────────
+# Re-generate with: python train_model.py
+models/artifacts.pkl
+
+# ── Data (raw CSV — add back if under 100 MB) ────────────────
+# data/
+
+# ── Streamlit cache ──────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── NLTK data ────────────────────────────────────────────────
+nltk_data/
+
+# ── IDE / Editor ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── macOS ────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
